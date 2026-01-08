@@ -35,12 +35,4 @@ The server will run on http://localhost:3000
 ### Portfolio APIs
 - GET /api/v1/portfolio
 
----
 
-## Assumptions Made During Implementation
-
-- Authentication is mocked using a single hardcoded user.
-- No real market data or live trading integration is used.
-- Orders are executed immediately for simplicity.
-- Prices are simulated using stored instrument data.
-- MongoDB is used as a lightweight local database.
